@@ -29,7 +29,7 @@
         compatible = "zmk,combos";
 
         to_game {
-            bindings = <&to 10>;
+            bindings = <&to 11>;
             key-positions = <20 31>;
             layers = <0>;
         };
@@ -37,7 +37,7 @@
         lalt {
             bindings = <&kp LALT>;
             key-positions = <10 11>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
@@ -45,7 +45,7 @@
         ralt {
             bindings = <&kp RALT>;
             key-positions = <19 18>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
@@ -53,7 +53,7 @@
         lctl {
             bindings = <&kp LCTRL>;
             key-positions = <11 12>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
@@ -61,7 +61,7 @@
         rctl {
             bindings = <&kp RCTRL>;
             key-positions = <18 17>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
@@ -69,7 +69,7 @@
         lsft {
             bindings = <&kp LSHFT>;
             key-positions = <12 13>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
@@ -77,19 +77,19 @@
         rsft {
             bindings = <&kp RSHFT>;
             key-positions = <17 16>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
             timeout-ms = <20>;
             require-prior-idle-ms = <20>;
         };
 
         to_editor {
-            bindings = <&to 1>;
+            bindings = <&to 2>;
             key-positions = <3 2 1 0>;
             layers = <0>;
         };
 
         game_time {
-            bindings = <&to 11>;
+            bindings = <&to 1>;
             key-positions = <7 8 9 6>;
             layers = <0>;
         };
@@ -97,7 +97,7 @@
         no_more_games {
             bindings = <&to 0>;
             key-positions = <6 7 8 9>;
-            layers = <11>;
+            layers = <1>;
         };
     };
 
@@ -177,20 +177,29 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                                                 &kp Q             &kp W        &kp F         &kp P         &kp B         &kp J         &kp L             &kp U          &kp Y        &kp SINGLE_QUOTE
-                                                 &dpm LEFT_META A  &dpm LALT R  &dpm LCTRL S  &dpm LSHFT T  &kp G         &kp M         &dpm RSHFT N      &dpm RCTRL E   &dpm RALT I  &dpm RIGHT_META O
-&dpm LA(LC(LG(LEFT_SHIFT))) LANG_ZENKAKUHANKAKU  &dpl 5 Z          &kp X        &kp C         &kp D         &kp V         &kp K         &kp H             &kp COMMA      &kp DOT      &dpl 5 SLASH       &kp RA(RC(RG(RIGHT_SHIFT)))
-                                                                                &dpl 6 ESC    &dpl 3 SPACE  &dpl 4 TAB    &dpl 8 ENTER  &dpl 7 BACKSPACE  &dpl 9 DELETE
+                                                 &kp Q             &kp W        &kp F         &kp P         &kp B         &kp J         &kp L             &kp U           &kp Y        &kp SINGLE_QUOTE
+                                                 &dpm LEFT_META A  &dpm LALT R  &dpm LCTRL S  &dpm LSHFT T  &kp G         &kp M         &dpm RSHFT N      &dpm RCTRL E    &dpm RALT I  &dpm RIGHT_META O
+&dpm LA(LC(LG(LEFT_SHIFT))) LANG_ZENKAKUHANKAKU  &dpl 6 Z          &kp X        &kp C         &kp D         &kp V         &kp K         &kp H             &kp COMMA       &kp DOT      &dpl 6 SLASH       &kp RA(RC(RG(RIGHT_SHIFT)))
+                                                                                &dpl 7 ESC    &dpl 4 SPACE  &dpl 5 TAB    &dpl 9 ENTER  &dpl 8 BACKSPACE  &dpl 10 DELETE
+            >;
+        };
+
+        game {
+            bindings = <
+       &trans            &kp R         &kp W   &kp E      &trans    &trans  &trans  &trans  &trans  &trans
+       &kp LEFT_SHIFT    &kp A         &kp S   &kp D      &kp F     &trans  &trans  &trans  &trans  &trans
+&mo 8  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp T   &kp C      &kp V     &trans  &trans  &trans  &trans  &trans  &trans
+                                       &trans  &kp SPACE  &kp Q     &trans  &trans  &trans
             >;
         };
 
         gd_editor {
             label = "GD_EDITOR";
             bindings = <
-               &kp H  &kp Q  &kp W        &kp E             &kp DELETE           &none  &none             &none  &none  &none
-               &kp Z  &kp A  &kp S        &kp D             &kp P                &none  &none             &none  &none  &none
-&dpm LSHIFT U  &kp R  &kp G  &kp C        &kp V             &kp F3               &none  &none             &none  &none  &none  &dctbl
-                             &hl ENTER 2  &dpm LCTRL SPACE  &dpm LEFT_ALT TAB    &mo 8  &dpl 7 BACKSPACE  &mo 9
+               &kp H  &kp Q  &kp W        &kp E             &kp DELETE           &none  &none             &none   &none  &none
+               &kp Z  &kp A  &kp S        &kp D             &kp P                &none  &none             &none   &none  &none
+&dpm LSHIFT U  &kp R  &kp G  &kp C        &kp V             &kp F3               &none  &none             &none   &none  &none  &dctbl
+                             &hl ENTER 3  &dpm LCTRL SPACE  &dpm LEFT_ALT TAB    &mo 9  &dpl 8 BACKSPACE  &mo 10
             >;
         };
 
@@ -284,15 +293,6 @@
             >;
 
             label = "MINECRAFT";
-        };
-
-        game {
-            bindings = <
-       &trans            &kp R         &kp W   &kp E      &trans    &trans  &trans  &trans  &trans  &trans
-       &kp LEFT_SHIFT    &kp A         &kp S   &kp D      &kp F     &trans  &trans  &trans  &trans  &trans
-&mo 7  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp T   &kp C      &kp V     &trans  &trans  &trans  &trans  &trans  &trans
-                                       &trans  &kp SPACE  &kp Q     &trans  &trans  &trans
-            >;
         };
     };
 };
