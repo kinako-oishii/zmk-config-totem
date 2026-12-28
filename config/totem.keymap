@@ -91,6 +91,13 @@
         game_time {
             bindings = <&to 11>;
             key-positions = <7 8 9 6>;
+            layers = <0>;
+        };
+
+        no_more_games {
+            bindings = <&to 0>;
+            key-positions = <6 7 8 9>;
+            layers = <11>;
         };
     };
 
