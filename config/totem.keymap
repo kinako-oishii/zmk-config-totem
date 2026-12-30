@@ -186,10 +186,10 @@
 
         game {
             bindings = <
-       &trans            &kp R         &kp W   &kp E      &trans    &trans  &trans  &trans  &trans  &trans
+       &trans            &kp R         &kp W   &kp Q      &trans    &trans  &trans  &trans  &trans  &trans
        &kp LEFT_SHIFT    &kp A         &kp S   &kp D      &kp F     &trans  &trans  &trans  &trans  &trans
 &mo 8  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp T   &kp C      &kp V     &trans  &trans  &trans  &trans  &trans  &trans
-                                       &trans  &kp SPACE  &kp Q     &trans  &trans  &trans
+                                       &trans  &kp SPACE  &kp E     &trans  &trans  &trans
             >;
         };
 
